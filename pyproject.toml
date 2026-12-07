@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chat-history-trimmer"
+version = "0.1.0"
+description = "Fit LLM chat histories into a token budget without breaking tool-call pairs."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Sri Ruthuhasa Komma" }]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["llm", "chat", "tokens", "context-window", "agents"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["chat_trimmer"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "chat_trimmer"]
+addopts = "--doctest-modules"
